@@ -31,7 +31,7 @@ A web application for **project scheduling** using the **Critical Path Method (C
 ## Project Structure
 
 ```
-ord-gantt-ro-app/
+ord-gantt-diagram/
 ├── src/
 │   ├── app/
 │   │   ├── features/
@@ -74,8 +74,8 @@ npm install -g @angular/cli
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/ord-gantt-ro-app.git
-cd ord-gantt-ro-app
+git clone https://github.com/mirantoo/ord-gantt-diagram.git
+cd ord-gantt-diagram
 
 # Install dependencies
 npm install
